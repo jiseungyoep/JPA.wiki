@@ -1,4 +1,4 @@
-Welcome to the JAP wiki!
+
 /*
 			jpa이라는 능동적 query 테스트
 		 	EntityManagerFactory persistence.xml에서 persistence-unit name 이름을 가지고
