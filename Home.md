@@ -1,8 +1,9 @@
-JPA 능동적 query
+# JPA 능동적 query
 
 
 
- /*
+ 
+/*
 			jpa이라는 능동적 query
 		 	EntityManagerFactory persistence.xml에서 persistence-unit name 이름을 가지고
 		 	entity class list에 있는 entity 등록해둔 애들을 가지고 와서 처리해줌
